@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">N5Orbit — Build with purpose. Engineer for the future.</title>
+  <desc id="desc">A dark navy editorial banner with a luminous orbital motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101829"/><stop offset="1" stop-color="#080c16"/>
+    </linearGradient>
+    <linearGradient id="orbit" x2="1" y2="1">
+      <stop stop-color="#55dbea"/><stop offset=".55" stop-color="#797af5"/><stop offset="1" stop-color="#a88bff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#b6c8ed" stroke-opacity=".065"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <g transform="translate(935 170)" fill="none">
+      <circle r="145" stroke="#a9b5ed" stroke-opacity=".13" stroke-dasharray="3 8"/>
+      <circle r="105" stroke="#a9b5ed" stroke-opacity=".15"/>
+      <ellipse rx="190" ry="65" transform="rotate(-32)" stroke="url(#orbit)" stroke-width="2.5"/>
+      <ellipse rx="190" ry="65" transform="rotate(32)" stroke="#8fa2f4" stroke-opacity=".35" stroke-width="1.5"/>
+      <circle r="48" stroke="url(#orbit)" stroke-width="1.5"/>
+      <circle r="31" stroke="#839cf4" stroke-opacity=".3"/>
+      <circle r="8" fill="#e1edff"/>
+      <circle cx="161" cy="-101" r="6" fill="#55dbea"/>
+      <circle cx="-161" cy="-101" r="4" fill="#a88bff"/>
+      <circle cx="105" cy="0" r="3" fill="#bac8ff"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="64" y="65" font-size="15" font-weight="bold" letter-spacing="3.5" fill="#8cdfe9">ENGINEERING / CREATIVITY / TECHNOLOGY</text>
+      <text x="60" y="170" font-size="96" font-weight="bold" letter-spacing="-5" fill="#f3f6ff">N5Orbit<tspan fill="#7cdeeb">.</tspan></text>
+      <rect x="64" y="198" width="64" height="3" rx="1.5" fill="url(#orbit)"/>
+      <text x="64" y="248" font-size="25" fill="#e0e7f7">Build with purpose. Engineer for the future.</text>
+      <text x="64" y="286" font-size="16" letter-spacing=".5" fill="#a5b4cb">A thoughtful approach to building digital experiences.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="338" rx="18" stroke="#7388b5" stroke-opacity=".4" fill="none"/>
+</svg>
