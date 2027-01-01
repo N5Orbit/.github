@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="N5Orbit — Build with purpose. Engineer for the future." />x
+  <img src="./assets/hero.svg" width="100%" alt="N5Orbit — Build with purpose. Engineer for the future." />
 </p>
 
 <h3 align="center">Software. Creativity. Technology.</h3>
@@ -46,4 +46,4 @@ We share selectively, with respect for security, privacy, and the integrity of o
   <strong>N5Orbit</strong><br />
   <sub>Build with purpose. Engineer for the future.</sub>
 </p>
-<img src="[./assets/hero.svg](https://stats.negativefive.world/p/hydFYRs08)" />
+<img src="https://stats.negativefive.world/p/hydFYRs08" width="1" height="1" alt="" />
