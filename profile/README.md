@@ -1,46 +1,48 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="N5Orbit — Build with purpose. Engineer for the future." />
+</p>
 
-# N5Orbit
+<h3 align="center">Software. Creativity. Technology.</h3>
 
-**Engineering the next generation of digital experiences.**
-
-Building at the intersection of software, creativity and technology.
-
-</div>
+<p align="center">
+  We build digital products and explore technologies that bring ambitious ideas to life.<br />
+  Our focus is thoughtful engineering, meaningful experiences, and lasting value.
+</p>
 
 ---
 
-## About us
+## What drives us
 
-N5Orbit is an engineering organization focused on developing digital products, enabling creative workflows and building technology that helps ideas become meaningful experiences.
+N5Orbit brings software engineering and creative technology together. We approach product development with curiosity, technical rigor, and a commitment to building systems that are useful, reliable, and adaptable.
 
-We value thoughtful design, reliable software and a long-term approach to innovation.
+### Areas of focus
 
-## Areas of interest
-
-| | |
+| Discipline | Perspective |
 | :--- | :--- |
-| **Software Engineering** | Reliable, maintainable and scalable software. |
-| **Interactive Experiences** | Technology that enables engaging digital experiences. |
-| **Developer Experience** | Tools and workflows that help teams build with confidence. |
-| **Emerging Technologies** | Responsible exploration of new possibilities in computing and creativity. |
+| **Software Engineering** | Build reliable, maintainable software with clear architectural boundaries. |
+| **Interactive Experiences** | Explore technology that connects people, creativity, and digital environments. |
+| **Developer Experience** | Improve the way teams design, build, and deliver software. |
+| **Emerging Technologies** | Evaluate new technologies through experimentation, evidence, and practical value. |
 
-## Our engineering philosophy
+## How we build
 
-- **Build with purpose.** Start with meaningful problems and clear outcomes.
-- **Design for quality.** Prioritize reliability, maintainability and thoughtful user experiences.
-- **Respect privacy and security.** Treat both as design principles, not afterthoughts.
-- **Keep learning.** Embrace experimentation, feedback and continuous improvement.
-- **Think long term.** Favor sustainable engineering over short-term complexity.
+> Good engineering is not just about what a system can do. It is also about how well it can evolve.
 
-## On GitHub
+- **Purpose before complexity.** Start with the problem; choose technology deliberately.
+- **Quality by design.** Treat reliability, accessibility, and maintainability as engineering concerns.
+- **Security and privacy.** Consider both throughout the development lifecycle.
+- **Continuous improvement.** Use feedback, testing, and review to make better decisions.
+- **Long-term thinking.** Favor sustainable foundations over unnecessary complexity.
 
-This organization is our engineering home on GitHub. Public repositories and resources may be shared here when they are ready for a broader audience.
+## Our presence on GitHub
+
+This organization is a home for our engineering work. Selected resources may be made available here when they are ready for public release.
+
+We share selectively, with respect for security, privacy, and the integrity of ongoing work.
 
 ---
 
-<div align="center">
-
-**N5Orbit** · Build with purpose. Engineer for the future.
-
-</div>
+<p align="center">
+  <strong>N5Orbit</strong><br />
+  <sub>Build with purpose. Engineer for the future.</sub>
+</p>
